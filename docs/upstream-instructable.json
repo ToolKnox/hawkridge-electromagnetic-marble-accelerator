@@ -1,0 +1,863 @@
+{
+    "favorites": 295,
+    "featureFlag": true,
+    "keywords": [
+        "fusion360",
+        "magnet",
+        "arduino"
+    ],
+    "commentingEnabled": true,
+    "urlString": "Electromagnetic-Marble-Accelerator-for-Gravitrax",
+    "downloadUrl": "https://content.instructables.com/F0F/YWWK/M5V2492H/F0FYWWKM5V2492H.png",
+    "publishDate": "2025-01-14 07:56:10.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/",
+    "title": "Electromagnetic Marble Accelerator for Gravitrax",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<ol><li data-list=\"bullet\">150 grams PLA filament<\/li><li data-list=\"bullet\">1x Arduino Nano<\/li><li data-list=\"bullet\">2x RFP30N06LE 30A 60V MOSFET<\/li><li data-list=\"bullet\">1x L7808 Voltage Regulator<\/li><li data-list=\"bullet\">2x 10SQ050 Schottky diode<\/li><li data-list=\"bullet\">3x SS49E Hall effect sensor<\/li><li data-list=\"bullet\">2x 10k resistor (Can be substituted for smaller resistors down to 500 ohm)<\/li><li data-list=\"bullet\">1x 220 ohm resistor<\/li><li data-list=\"bullet\">1x LED<\/li><li data-list=\"bullet\">8x Female Jumper Wire<\/li><li data-list=\"bullet\">Solder<\/li><li data-list=\"bullet\">120 grams of 24 AWG copper wire (Magnet wire)<\/li><li data-list=\"bullet\">Hot glue<\/li><li data-list=\"bullet\">Super Glue<\/li><li data-list=\"bullet\">(12 V, 10A Power Supply)<\/li><li data-list=\"bullet\">(3D printer, Solder Iron)<\/li><\/ol>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FCV0KZEM5V2491H.png",
+        "modifiedDate": "2025-01-13 23:10:19.0",
+        "width": 2500,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F0F/YWWK/M5V2492H/F0FYWWKM5V2492H.png",
+        "imageNotes": [],
+        "id": "F0FYWWKM5V2492H",
+        "height": 2083
+    },
+    "maxStepsAllowed": 151,
+    "id": "EHYLQW4M5V20WUM",
+    "editVersion": 766,
+    "views": 35971,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "randofo",
+    "comments": 68,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F66/A5TF/LZTV3OWO/F66A5TFLZTV3OWO.jpg",
+        "urlString": "makeitmove2024",
+        "bannerUrl": "https://content.instructables.com/F66/A5TF/LZTV3OWO/F66A5TFLZTV3OWO.jpg",
+        "bannerFileId": "F66A5TFLZTV3OWO",
+        "title": "Make it Move",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 30,
+        "bannerUrlLarge": "https://content.instructables.com/F66/A5TF/LZTV3OWO/F66A5TFLZTV3OWO.jpg",
+        "prizeLevel": "Grand Prize",
+        "studentOnly": true,
+        "indexTags": ["internal"],
+        "bannerBody": "Engineering Student Contest",
+        "bannerUrlSmall": "https://content.instructables.com/F66/A5TF/LZTV3OWO/F66A5TFLZTV3OWO.jpg",
+        "hasAppleProducts": false,
+        "id": "VL6CQZCLZTV3OWU",
+        "state": "closed",
+        "deadline": "2025-01-13 23:59:00",
+        "bannerHeadline": "",
+        "startDate": "2024-09-17 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {
+            "title": "Personal Website",
+            "url": "https://lincolnclarke.com"
+        },
+        "downloadUrl": "https://content.instructables.com/F11/WL82/M9Y8DT3O/F11WL82M9Y8DT3O.jpg",
+        "about": "Building hardware & software - 3D printing - Microcontrollers - Full stack - AI",
+        "id": "MVKI61EKH1ZF7S3",
+        "screenName": "lincoln1clarke",
+        "isAdmin": false,
+        "followersCount": 36,
+        "recent": [
+            {
+                "urlString": "A-Pendulum-That-Balances-Upside-Down-Kapitza-Pendu",
+                "downloadUrl": "https://content.instructables.com/FME/JYLY/MX82ST4T/FMEJYLYMX82ST4T.jpg",
+                "title": "A Pendulum That Balances Upside Down (Kapitza Pendulum)"
+            },
+            {
+                "urlString": "EcoAffordable-Mass-Timber-Mid-rise-Housing-Co-op",
+                "downloadUrl": "https://content.instructables.com/FEC/48ZO/MDRNIFR1/FEC48ZOMDRNIFR1.png",
+                "title": "EcoAffordable: Mass Timber Mid-rise Housing Co-op"
+            },
+            {
+                "urlString": "EcoDome-Convention-Center-to-Greenhouse",
+                "downloadUrl": "https://content.instructables.com/FJM/X8F2/MB7YH163/FJMX8F2MB7YH163.png",
+                "title": "EcoDome: Convention Center to Greenhouse"
+            },
+            {
+                "urlString": "Dune-House-Adapting-to-the-Shifting-Dunes",
+                "downloadUrl": "https://content.instructables.com/FXV/ATWT/LYN00EY1/FXVATWTLYN00EY1.png",
+                "title": "Dune House: Adapting to the Shifting Dunes"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 57,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "PXL_20250114_070448272.jpg",
+                    "modifiedDate": "2025-01-14 12:34:07.0",
+                    "width": 2266,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1M/NSNC/M5WHGVCS/F1MNSNCM5WHGVCS.jpg",
+                    "imageNotes": [],
+                    "id": "F1MNSNCM5WHGVCS",
+                    "height": 1706
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "(From Above) Electromagnetic Marble Accelerator Gif - Made with Clipchamp.gif",
+                    "modifiedDate": "2025-01-14 12:33:00.0",
+                    "width": 426,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5G/CBWD/M5WHGVB8/F5GCBWDM5WHGVB8.gif",
+                    "imageNotes": [],
+                    "id": "F5GCBWDM5WHGVB8",
+                    "height": 240
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/",
+            "id": "SWUII7YM5V249H9",
+            "title": "Electromagnetic Marble Accelerator for Gravitrax",
+            "body": "<p>Hi, I'm Lincoln Clarke, a grade 12 student at Toronto French School. In physics class, I recently studied electromagnetism and induction, so when I saw this contest, I immediately thought of magnets as a great topic: Magnets can act at a distance\u2014to make things move.<\/p><p><br><\/p><p>In this Instructable, I'll show how I designed an electromagnetic marble accelerator. <\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 39,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Untitled video - Made with Clipchamp.gif",
+                "modifiedDate": "2025-01-13 23:14:44.0",
+                "width": 426,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/F6E/SSP5/M5V249H1/F6ESSP5M5V249H1.gif",
+                "imageNotes": [],
+                "id": "F6ESSP5M5V249H1",
+                "height": 240
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step1/Inspiration/",
+            "id": "SGFOUA0M5V24KCM",
+            "title": "Inspiration",
+            "body": "<p>I remembered using a Gauss cannon (As shown in the GIF above) in marble runs when I was little, but always disliking having to reset it. Electromagnets don't need resetting, and they provide even faster acceleration. Let's dive in!<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step1/Inspiration/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 201,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "desmos-graph (3).png",
+                "modifiedDate": "2025-01-13 23:41:40.0",
+                "width": 800,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FRG/YGQ4/M5V24EJA/FRGYGQ4M5V24EJA.png",
+                "imageNotes": [],
+                "id": "FRGYGQ4M5V24EJA",
+                "height": 800
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step2/Optimizing-the-Electromagnets/",
+            "id": "S8CP7MNM5V249HE",
+            "title": "Optimizing the Electromagnets",
+            "body": "<p>To start, the inner radius of the electromagnet (the hole in it) needs to be just large enough for the ball and the track to pass through. The inner radius will be 7.9 mm<\/p><p>Now, we need to optimize the outer radius.<\/p><p>Using the equation of the strength of an electromagnet and then developing it a bit, I created a Desmos graph that gives the magnetic field strength B in function of the outer radius of the electromagnet (given our inner radius). The formulas account for copper's specific heat capacity and increasing temperature as the device is used. I limited the power of the electromagnet to whatever causes a 1 degree increase in temperature per second the electromagnet is on (The electromagnet will be on for less than that each time). The power increases with increasing outer radius, because there's more copper to dissipate the heat. My graph also gives the mass of copper wire in function of the outer radius.<\/p><p><a href=\"https://www.desmos.com/calculator/ibfspb8tpz\" rel=\"nofollow noopener noreferrer\">Link to Desmos graph<\/a><\/p><p>As shown in the graph above, field strength B increases linearly as we increase radius, and mass increases quadratically.<\/p><p>So, there isn't really an obvious perfect value. I'm going to make the outer radius 17 mm.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step2/Optimizing-the-Electromagnets/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 369,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://gmail2488620.autodesk360.com/shares/public/SH286ddQT78850c0d8a497cbcfef3771041c\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "LinearAccelerator V3",
+                    "modifiedDate": "2025-01-13 23:44:47.0",
+                    "id": "FLABBJDM5V24ESC",
+                    "embedResourceUrl": "https://a360.co/4hd7vyK",
+                    "embedHost": "Fusion 360"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (2).png",
+                    "modifiedDate": "2025-01-14 13:53:41.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGY/B08G/M5WHGVPE/FGYB08GM5WHGVPE.png",
+                    "imageNotes": [],
+                    "id": "FGYB08GM5WHGVPE",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (3).png",
+                    "modifiedDate": "2025-01-14 13:53:31.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FY3/0WZR/M5WHGVOC/FY30WZRM5WHGVOC.png",
+                    "imageNotes": [],
+                    "id": "FY30WZRM5WHGVOC",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (4).png",
+                    "modifiedDate": "2025-01-14 13:53:25.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FD8/2CLR/M5WHGVNB/FD82CLRM5WHGVNB.png",
+                    "imageNotes": [],
+                    "id": "FD82CLRM5WHGVNB",
+                    "height": 1800
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step3/Detailed-Design/",
+            "id": "SSDIU55M5V249HF",
+            "title": "Detailed Design",
+            "body": "<p>In this section, I'll explain my main design considerations.<\/p><p>Here are my priorities:<\/p><ol><li data-list=\"ordered\">Making it easily printable; minimizing the need for supports, especially ones that would be difficult to remove.<\/li><li data-list=\"ordered\">Making it easy enough to manufacture (Finding a less tedious way to spool electromagnets than doing it manually.  I once built a project with multiple 300-turn electromagnets and that was so tedious 😭)<\/li><li data-list=\"ordered\">Building a housing for all the electronics. The final product looks much cleaner when the only wire coming out is a barrel jack for power.  It also makes it easier to keep the product and use it years from now.  With other Arduino projects I've made without electronics housings, I tend to go back to them later and I don't know where to put wires that have come lose.<\/li><\/ol><p>My biggest challenge I encountered was making the device assemble-able.  For printability reasons, I couldn't print the track and the electromagnets in once piece, so I needed to be able to insert the track after the electromagnets are assembled.  That's why I settled on an asymmetrical design where the track is wide at the front, making it easy to attach to the housing, and narrow at the back, allowing it to be inserted through the electromagnets (Picture 1).<\/p><p>The electromagnet assembly also can't be printed in one piece, and even if it were possible, that wouldn't satisfy goal #2, manufacturability, because the spools need to be wound on their own before attaching them into the device.  I added a thread in one end of each electromagnet, which serves both to wind the magnets, and to attach them into the final design (Picture 2).  For winding the magnets, I went with the simple solution of designing a threaded drill bit (red in picture 2).  Then, I just wound the electromagnets using a regular drill.  This avoids the need for a specialized spooling device.  After spooling, the electromagnets thread onto the connectors (blue in picture 2).<\/p><p>I designed the white housing in 3 pieces, top, middle, and bottom, because the black electromagnet assembly needs to be screwed in from the bottom, as shown in picture 3.  That requires a removable bottom.  The top and middle are separated for printability.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step3/Detailed-Design/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 96,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "PXL_20250114_014410819.jpg",
+                    "modifiedDate": "2025-01-13 22:59:26.0",
+                    "width": 1980,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZO/FCNO/M5V2474C/FZOFCNOM5V2474C.jpg",
+                    "imageNotes": [],
+                    "id": "FZOFCNOM5V2474C",
+                    "height": 1491
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FSP/HPW3/M7AHVV82/forge-derivs/204c97141/Bottom-Housing-with-Hex-Inserts.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Bottom-Housing-with-Hex-Inserts.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:09:57.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWH/9KDV/M7AHVHW1/FWH9KDVM7AHVHW1.png",
+                        "imageNotes": [],
+                        "id": "FWH9KDVM7AHVHW1",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Bottom Housing with Hex Inserts.stl",
+                    "modifiedDate": "2025-02-18 14:09:39.0",
+                    "downloadUrl": "https://content.instructables.com/FSP/HPW3/M7AHVV82/FSPHPW3M7AHVV82.stl",
+                    "id": "FSPHPW3M7AHVV82",
+                    "embedResourceUrl": "https://content.instructables.com/FSP/HPW3/M7AHVV82/FSPHPW3M7AHVV82.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F3H/S5EV/M7AHVV93/forge-derivs/988004fe1/Electromagnet-1-Connector.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Electromagnet-1-Connector.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:00.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEJ/1P9Y/M7AHVHW2/FEJ1P9YM7AHVHW2.png",
+                        "imageNotes": [],
+                        "id": "FEJ1P9YM7AHVHW2",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electromagnet 1 Connector.stl",
+                    "modifiedDate": "2025-02-18 14:09:43.0",
+                    "downloadUrl": "https://content.instructables.com/F3H/S5EV/M7AHVV93/F3HS5EVM7AHVV93.stl",
+                    "id": "F3HS5EVM7AHVV93",
+                    "embedResourceUrl": "https://content.instructables.com/F3H/S5EV/M7AHVV93/F3HS5EVM7AHVV93.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQ2/8UEX/M7AHVVA5/forge-derivs/f187df161/Electromagnet-1-Spool.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Electromagnet-1-Spool.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:05.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FHZ/0O1Q/M7AHVWQ1/FHZ0O1QM7AHVWQ1.png",
+                        "imageNotes": [],
+                        "id": "FHZ0O1QM7AHVWQ1",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electromagnet 1 Spool.stl",
+                    "modifiedDate": "2025-02-18 14:09:46.0",
+                    "downloadUrl": "https://content.instructables.com/FQ2/8UEX/M7AHVVA5/FQ28UEXM7AHVVA5.stl",
+                    "id": "FQ28UEXM7AHVVA5",
+                    "embedResourceUrl": "https://content.instructables.com/FQ2/8UEX/M7AHVVA5/FQ28UEXM7AHVVA5.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FXT/1AQD/M7AHVVB7/forge-derivs/72f553921/Electromagnet-2-connector.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Electromagnet-2-connector.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:09.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWJ/753J/M7AHVWQ2/FWJ753JM7AHVWQ2.png",
+                        "imageNotes": [],
+                        "id": "FWJ753JM7AHVWQ2",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electromagnet 2 connector.stl",
+                    "modifiedDate": "2025-02-18 14:09:47.0",
+                    "downloadUrl": "https://content.instructables.com/FXT/1AQD/M7AHVVB7/FXT1AQDM7AHVVB7.stl",
+                    "id": "FXT1AQDM7AHVVB7",
+                    "embedResourceUrl": "https://content.instructables.com/FXT/1AQD/M7AHVVB7/FXT1AQDM7AHVVB7.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F6P/5ZCF/M7AHVVCB/forge-derivs/696712ad1/Electromagnet-2-spool.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Electromagnet-2-spool.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:11.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMI/2NCA/M7AHWDUT/FMI2NCAM7AHWDUT.png",
+                        "imageNotes": [],
+                        "id": "FMI2NCAM7AHWDUT",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electromagnet 2 spool.stl",
+                    "modifiedDate": "2025-02-18 14:09:49.0",
+                    "downloadUrl": "https://content.instructables.com/F6P/5ZCF/M7AHVVCB/F6P5ZCFM7AHVVCB.stl",
+                    "id": "F6P5ZCFM7AHVVCB",
+                    "embedResourceUrl": "https://content.instructables.com/F6P/5ZCF/M7AHVVCB/F6P5ZCFM7AHVVCB.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4K/2736/M7AHVVDF/forge-derivs/fa44e4b61/Middle-Housing.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Middle-Housing.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:20.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FQN/8I3S/M7AHVRPK/FQN8I3SM7AHVRPK.png",
+                        "imageNotes": [],
+                        "id": "FQN8I3SM7AHVRPK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Middle Housing.stl",
+                    "modifiedDate": "2025-02-18 14:09:50.0",
+                    "downloadUrl": "https://content.instructables.com/F4K/2736/M7AHVVDF/F4K2736M7AHVVDF.stl",
+                    "id": "F4K2736M7AHVVDF",
+                    "embedResourceUrl": "https://content.instructables.com/F4K/2736/M7AHVVDF/F4K2736M7AHVVDF.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FLQ/8IPA/M7AHVVEK/forge-derivs/3e0d6aba1/Spooler.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Spooler.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:14.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FY5/WE1Y/M7AHVHW3/FY5WE1YM7AHVHW3.png",
+                        "imageNotes": [],
+                        "id": "FY5WE1YM7AHVHW3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Spooler.stl",
+                    "modifiedDate": "2025-02-18 14:09:51.0",
+                    "downloadUrl": "https://content.instructables.com/FLQ/8IPA/M7AHVVEK/FLQ8IPAM7AHVVEK.stl",
+                    "id": "FLQ8IPAM7AHVVEK",
+                    "embedResourceUrl": "https://content.instructables.com/FLQ/8IPA/M7AHVVEK/FLQ8IPAM7AHVVEK.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F09/MDY6/M7AHVVFQ/forge-derivs/c2f2c22d1/Support-Blocker.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Support-Blocker.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:15.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4S/3H10/M7AHWDUU/F4S3H10M7AHWDUU.png",
+                        "imageNotes": [],
+                        "id": "F4S3H10M7AHWDUU",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Support Blocker.stl",
+                    "modifiedDate": "2025-02-18 14:09:52.0",
+                    "downloadUrl": "https://content.instructables.com/F09/MDY6/M7AHVVFQ/F09MDY6M7AHVVFQ.stl",
+                    "id": "F09MDY6M7AHVVFQ",
+                    "embedResourceUrl": "https://content.instructables.com/F09/MDY6/M7AHVVFQ/F09MDY6M7AHVVFQ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FNN/58J7/M7AHVVGX/forge-derivs/3fee52b91/Top-Housing.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Top-Housing.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:19.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FAN/BURR/M7AHVTSE/FANBURRM7AHVTSE.png",
+                        "imageNotes": [],
+                        "id": "FANBURRM7AHVTSE",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Top Housing.stl",
+                    "modifiedDate": "2025-02-18 14:09:53.0",
+                    "downloadUrl": "https://content.instructables.com/FNN/58J7/M7AHVVGX/FNN58J7M7AHVVGX.stl",
+                    "id": "FNN58J7M7AHVVGX",
+                    "embedResourceUrl": "https://content.instructables.com/FNN/58J7/M7AHVVGX/FNN58J7M7AHVVGX.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FVA/MOUH/M7AHVVI5/forge-derivs/cd4204b91/Track.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Track.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:10:20.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FOZ/W8C3/M7AHVS39/FOZW8C3M7AHVS39.png",
+                        "imageNotes": [],
+                        "id": "FOZW8C3M7AHVS39",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Track.stl",
+                    "modifiedDate": "2025-02-18 14:09:57.0",
+                    "downloadUrl": "https://content.instructables.com/FVA/MOUH/M7AHVVI5/FVAMOUHM7AHVVI5.stl",
+                    "id": "FVAMOUHM7AHVVI5",
+                    "embedResourceUrl": "https://content.instructables.com/FVA/MOUH/M7AHVVI5/FVAMOUHM7AHVVI5.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step4/3D-Printing/",
+            "id": "S10UOKOM5V249HG",
+            "title": "3D Printing",
+            "body": "<p>3D print one of every part below.<\/p><p>My main tips for printing are<\/p><ol><li data-list=\"ordered\">Use resolution higher than 0.17 mm layer height because of screws<\/li><li data-list=\"ordered\">Use support blockers for small areas that don't need supports. I've added an STL of a large block I designed for this purpose rather than adding a bunch of little ones in Cura.<\/li><li data-list=\"ordered\">Print electromagnet spools separately: Don't use support brim, and set support overhang to 80 degrees. Also set X/Y distance over 1 mm and set X/Y support distance to take priority over Z. Otherwise supports can stick to the threads.<\/li><\/ol>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step4/3D-Printing/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 515,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Screenshot 2025-02-18 172432.png",
+                "modifiedDate": "2025-02-19 06:46:13.0",
+                "width": 1732,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FVT/U44Z/M7BXBG5Y/FVTU44ZM7BXBG5Y.png",
+                "imageNotes": [],
+                "id": "FVTU44ZM7BXBG5Y",
+                "height": 1951
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step5/Circuit-Design-Electromagnet-Control/",
+            "id": "SV80L6GM5V249HV",
+            "title": "Circuit Design: Electromagnet Control",
+            "body": "<p>Our circuit needs to be capable of turning on and off 2 electromagnets, which will each draw 12V, and around 4.5 amps.<\/p><p>We'll use 2 MOSFETs with the Arduino. However, the MOSFETs need additional protection because of the back emf induced by the electromagnets when turned on or off. This is not intuitive, and I fried a MOSFET in my first prototype before I realized this.<\/p><p>Faraday's law of induction explains why the back emf or flyback is produced: A changing magnetic field in a solenoid induces a current in the solenoid to oppose the change in magnetic field. When a solenoid is on, it creates its own magnetic field. When you turn it off, that magnetic field decreases rapidly and a current is induced in the solenoid to oppose the change. Because the current is opposing the change, the solenoid lead that was initially + becomes - and vice versa. That can damage MOSFETs.<\/p><p>We need to add a flyback diode on each electromagnet. To pick which diode to use, we need to calculate the voltage of the back emf.<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">EMF = - (μ * N^2 * A / L) * (dI / dt)<\/div><div class=\"ql-code-block\" data-language=\"plain\">Where:<\/div><div class=\"ql-code-block\" data-language=\"plain\">μ: Permeability of free space<\/div><div class=\"ql-code-block\" data-language=\"plain\">N^2: Number of turns squared.<\/div><div class=\"ql-code-block\" data-language=\"plain\">A: Cross-sectional area of the solenoid.<\/div><div class=\"ql-code-block\" data-language=\"plain\">L: Length of the solenoid.<\/div><div class=\"ql-code-block\" data-language=\"plain\">dI / dt: Rate of change of current.<\/div><\/div><p>Substituting our values, we can find the EMF. First, we need to calculate the number of turns given the mass of wire, since I didn't manually count as I spooled the electromagnets, but I did weigh them before and after spooling.<\/p><p>They have an average of 58 grams of copper per magnet. 454 grams is 251 meters, so 58 grams is 32 meters.<\/p><p>The average circumference is<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">C = 2 * pi * (r2 + r1)/2 = pi * (r2 + r1) = pi * (17.25 mm + 8.7 mm) = 81.5 mm = 0.0815 m<\/div><\/div><p>Dividing the total length by average circumference gives the number of turns: 32/0.0815 = 393 turns.<\/p><p>We also need to calculate the electrical current.<\/p><p>The 24 AWG wire we used has a resistance of 0.085 Ω/m. Multiplying by 32, the solenoid has a resistance of 2.72 Ω.<\/p><p>So, the current is 12 V/2.72 Ω = 4.41 A. When turning the electromagnet off, we'll make the assumption current decreases to zero in 1 millisecond.<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">EMF = - (μ * N^2 * pi * r^2 / L) * (dI / dt)<\/div><div class=\"ql-code-block\" data-language=\"plain\">EMF = - (4π × 10^-7 H/m * 393^2 * pi * (0.017 m)^2 / 0.017 m) * (-4.41 A/0.001 s)<\/div><div class=\"ql-code-block\" data-language=\"plain\">EMF = 45.7 V<\/div><\/div><p>So, we'll use a 50 V, 10 A (10SQ050) Schottky diode on each electromagnet along with a 30V, 60A MOSFET (RFP30N06LE).<\/p><p><br><\/p><p>With the MOSFET, we'll use a 10k pull-down resistor which keeps the MOSFET off until the Arduino turns on 5V logic.  You can use smaller resistor values down to 500 ohm, but lower values than that aren't ideal because current  circulating between GND and 5V logic becomes large.<\/p><p><br><\/p><p>The wiring for the electromagnet control is shown in the diagram.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step5/Circuit-Design-Electromagnet-Control/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 201,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Screenshot 2025-01-15 212126.png",
+                "modifiedDate": "2025-01-15 18:21:41.0",
+                "width": 2105,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FD3/UAZS/M5XWWHVF/FD3UAZSM5XWWHVF.png",
+                "imageNotes": [],
+                "id": "FD3UAZSM5XWWHVF",
+                "height": 1546
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step6/Circuit-Design-Sensing/",
+            "id": "SV5C8MXM5WHGWIL",
+            "title": "Circuit Design: Sensing",
+            "body": "<p>Okay, so our circuit is capable of turning on and off the two electromagnets, but how will the Arduino know <strong>when<\/strong> to turn them on and off?<\/p><p>We'll use analog hall effect sensors (model SS49E), which sense magnetic field intensity.<\/p><p>First, we'll have a hall sensor under the track at the very front of the device, along with some very small, circular, permanent magnets (I stacked 4 3mm*1mm magnets). When the ball rolls into the device, its high magnetic permeability will change the magnetic field produced by those magnets, changing the value we read from the hall sensor. That allows the Arduino to sense when the ball rolls in, which will trigger the first electromagnet to be turned on.<\/p><p>Then, there's a hall sensor inside each of the two electromagnets. The electromagnets produce a magnetic field, which again, changes when the ball rolls in. The value we from the hall sensor will reach a maximum when the ball gets to the middle of the electromagnet and that's the point at which we shut off the electromagnet. If it's electromagnet #1, this also triggers #2 to be turned on.<\/p><p>The wiring for hall sensors is very simple as shown in the diagram.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step6/Circuit-Design-Sensing/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 87,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Screenshot 2025-02-18 172601.png",
+                "modifiedDate": "2025-02-19 06:46:36.0",
+                "width": 1554,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FMZ/IY5A/M7BXBG9P/FMZIY5AM7BXBG9P.png",
+                "imageNotes": [],
+                "id": "FMZIY5AM7BXBG9P",
+                "height": 1914
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step7/Complete-Circuit/",
+            "id": "S6H2FZ9M5WHGWIM",
+            "title": "Complete Circuit",
+            "body": "<p>Combining the last two steps and adding an LED which will indicate when the electromagnets are on, we get the circuit in the diagram above.<\/p><p>I soldered everything and used perfboard for the MOSFETs.  I ended up making somewhat of a 3D circuit.  The Schottky diodes are large so I soldered them vertically onto the perfboard and then bent them around.<\/p><p>By the end, it does get really messy with all the wires! I added electrical tape around any exposed wires.<\/p><p>Fortunately, the housing hides the mess!<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step7/Complete-Circuit/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 121,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (11).png",
+                    "modifiedDate": "2025-01-15 18:47:35.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOW/IO8X/M5XWWI47/FOWIO8XM5XWWI47.png",
+                    "imageNotes": [],
+                    "id": "FOWIO8XM5XWWI47",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (12).png",
+                    "modifiedDate": "2025-01-15 18:47:24.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMG/8LRI/M5XWWI2T/FMG8LRIM5XWWI2T.png",
+                    "imageNotes": [],
+                    "id": "FMG8LRIM5XWWI2T",
+                    "height": 1800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images) (13).png",
+                    "modifiedDate": "2025-01-15 18:47:13.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRV/AD7C/M5XWWI1G/FRVAD7CM5XWWI1G.png",
+                    "imageNotes": [],
+                    "id": "FRVAD7CM5XWWI1G",
+                    "height": 1800
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step8/Assembly/",
+            "id": "SIUDP7DM5V249HX",
+            "title": "Assembly",
+            "body": "<p>Before coiling the electromagnets, glue in a hall effect sensor and tape around it (Picture 4). Then coil them using the drill.<\/p><p>Screw the electromagnet connectors together with M3 screws, and THEN screw on the electromagnet (Picture 5).<\/p><p>For the first Hall sensor, superglue four small magnets (I used 1mm*3mm) to add a magnetic field.<\/p><p>Screw the electromagnet assembly into the middle housing.  Then, screw the top housing.  Next, insert the track into the electromagnets, and snap it onto the top housing (with superglue).<\/p><p>Glue the first hall sensor to the bottom of the track.<\/p><p>Solder the MOSFETs to the perfboard, and then solder all the electronics in the housing.  Glue the barrel jack using superglue.<\/p><p>Screw on the bottom casing.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step8/Assembly/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 347,
+            "files": [
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "HallTest.ino",
+                    "modifiedDate": "2025-01-13 22:51:35.0",
+                    "downloadUrl": "https://content.instructables.com/FVC/0CB5/M5V246UL/FVC0CB5M5V246UL.ino",
+                    "id": "FVC0CB5M5V246UL"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "ElectroMagnetTestForLinearAccelerator.ino",
+                    "modifiedDate": "2025-01-13 22:51:54.0",
+                    "downloadUrl": "https://content.instructables.com/FQI/A1AW/M5V246V1/FQIA1AWM5V246V1.ino",
+                    "id": "FQIA1AWM5V246V1"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic_Linear_AcceleratorCode.ino",
+                    "modifiedDate": "2025-01-15 19:21:05.0",
+                    "downloadUrl": "https://content.instructables.com/FR9/6WY4/M5XWWI8O/FR96WY4M5XWWI8O.ino",
+                    "id": "FR96WY4M5XWWI8O"
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step9/Programming/",
+            "id": "SVHI6D7M5V249HY",
+            "title": "Programming",
+            "body": "<p>There are a couple of tests we need to do before uploading the final code. First, we need to find the threshold at which to set the first hall sensor. Using the code \"HallTest\", I had the Arduino print the value from the first hall sensor to the serial monitor, and rolled a ball over the hall sensor. I found that with no all, the value was around 366, and with a ball, the value went down to around 361. I set it so that it detects a ball when the value falls below 365.<\/p><p>The next test is finding the value of the hall sensor in the electromagnets when the ball is at the center. When the ball reaches the center, we want to turn the electromagnet off so that it isn't pulling the ball back. For this test I programmed the file \"ElectromagnetTest...\" It basically just turns the electromagnet on for a couple seconds, and I allow the ball to get sucked to the center. I recorded my screen while I did this because it happens quickly.<\/p><p>I found that with the magnet off, the reading was around 523. With the magnet on and no ball, it read 544. As the ball approaches the center, the reading increases. With the magnet on and ball in the middle, the reading was 560.<\/p><p>I set it to turn off the first electromagnet when the value reached 551, since at that point things are happening very quickly, and by the time the electromagnet actually turns off, the ball is likely in the middle.<\/p><p>The second hall sensor didn't collaborate so well. In the test I just described, it worked fine. But when I uploaded the final program, the first electromagnet seemed to be interfering with results. After doing some testing and printing hall sensor readings to the serial monitor, I went for the simplest solution, which actually works very well: Setting a hard-coded amount of time for the second electromagnet to be on for. I played around with different values and ended up setting it at 83 milliseconds.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step9/Programming/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 37,
+            "files": [{
+                "image": true,
+                "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/2rj3fEXHb98?feature=oembed\" title=\"3D Printed Electromagnetic Marble Accelerator Demo\" width=\"1024\"><\/iframe>",
+                "embedType": "VIDEO",
+                "name": "3D Printed Electromagnetic Marble Accelerator Demo",
+                "modifiedDate": "2025-01-13 22:56:46.0",
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FXR/KSQW/M5V246VI/FXRKSQWM5V246VI.jpg",
+                "imageNotes": [],
+                "id": "FXRKSQWM5V246VI",
+                "embedResourceUrl": "https://youtu.be/2rj3fEXHb98",
+                "embedHost": "YouTube",
+                "embedAuthor": "Linx 3D Printing"
+            }],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step10/The-Final-Product/",
+            "id": "S4NLPLBM5V249I3",
+            "title": "The Final Product",
+            "body": "<p>It works really well! I'm very impressed at the speed gets the ball going and at the height that speed can get the ball up.  It truly makes an perpetual marble run\u2014and a decently long one too!<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step10/The-Final-Product/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 354,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "desmos-graph (4).png",
+                    "modifiedDate": "2025-01-15 19:18:23.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FP3/9WH9/M5XWWI72/FP39WH9M5XWWI72.png",
+                    "imageNotes": [],
+                    "id": "FP39WH9M5XWWI72",
+                    "height": 800
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic_Linear_AcceleratorCode.ino",
+                    "modifiedDate": "2025-01-18 16:58:33.0",
+                    "downloadUrl": "https://content.instructables.com/FV9/U9U1/M6278POY/FV9U9U1M6278POY.ino",
+                    "id": "FV9U9U1M6278POY"
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step11/Potential-Improvements/",
+            "id": "SQXDOANM5XWWIAN",
+            "title": "Potential Improvements",
+            "body": "<p>I'm very happy with the 3D design. The only change I'd maybe make would be to make the 2 electromagnet connectors one piece instead of two. That would require a bit more supports for printing, but probably still easy enough to remove, and it would make assembly a bit quicker.<\/p><p>The coding works well, but if the device was sitting for a long time, or temperatures changed, it's possible that the readings from the hall effect sensors would be slightly different. On the ones in the electromagnets, that's not such a big deal, because the thresholds aren't as sensitive. However, on the first hall sensor, even the value changing by 2 analog increments could cause the device to detect a ball even when one isn't there, or to never detect a ball at all. To improve this, we could a calibration period at the beginning where the user makes sure there's no ball on the track, and the Arduino sets the detection threshold to 1 analog increments below the lowest value sensed with no ball.<\/p><p>I've made this improvement and added the new code below. It also rapidly flashes the LED to let the user know it's calibrating.<\/p><p>A potential further improvement would be to continuously calibrate the first hall sensor while the device is on. This allows for fluctuations in temperatures during operation. The other 2 hall sensors definitely do change temperature, and my current code uses the imperfect workaround of setting a tolerant threshold. However, as shown in the graph above which depicts the magnetic force on the ball in function of its displacement from the center of the electromagnet, it's highly favorable to turn off the electromagnet precisely when the ball gets to the center. Sooner reduces the impulse, and being late pulls the ball back as it exist the electromagnet. The threshold is good enough, but a better solution could be to use the derivative of the hall sensor's output, which should switch signs as the ball passes through the middle.<\/p><p>The last improvement is a parametric rail to go after the accelerator, which I'll explain in the next step.<\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step11/Potential-Improvements/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 253,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2025-01-18 204847.png",
+                    "modifiedDate": "2025-01-18 17:49:06.0",
+                    "width": 2302,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FED/RT9G/M6278PZ3/FEDRT9GM6278PZ3.png",
+                    "imageNotes": [],
+                    "id": "FEDRT9GM6278PZ3",
+                    "height": 508
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://gmail2488620.autodesk360.com/shares/public/SH286ddQT78850c0d8a4319be4309d03c934\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Parametric Rail",
+                    "modifiedDate": "2025-01-18 17:49:28.0",
+                    "id": "F6UGORGM6278Q0R",
+                    "embedResourceUrl": "https://a360.co/3WpIp7w",
+                    "embedHost": "Fusion 360"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Electromagnetic Marble Accelerator (Write-up images).png",
+                    "modifiedDate": "2025-01-18 18:08:50.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCE/AAF8/M6278Q1N/FCEAAF8M6278Q1N.png",
+                    "imageNotes": [],
+                    "id": "FCEAAF8M6278Q1N",
+                    "height": 1800
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYK/LHN6/M6278Q3D/forge-derivs/118605b11/Extra-long-rail-(6-hex)- -50-mm-climb.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Extra-long-rail-(6-hex)- -50-mm-climb.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-01-18 18:10:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FDZ/37IQ/M6278ML8/FDZ37IQM6278ML8.png",
+                        "imageNotes": [],
+                        "id": "FDZ37IQM6278ML8",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Extra long rail (6 hex) + 50 mm climb.stl",
+                    "modifiedDate": "2025-01-18 18:10:21.0",
+                    "downloadUrl": "https://content.instructables.com/FYK/LHN6/M6278Q3D/FYKLHN6M6278Q3D.stl",
+                    "id": "FYKLHN6M6278Q3D",
+                    "embedResourceUrl": "https://content.instructables.com/FYK/LHN6/M6278Q3D/FYKLHN6M6278Q3D.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F9P/EXYS/M7AHVUQI/forge-derivs/efeec1401/4-hex-length,-50-mm-guard,-30mm-climb.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "4-hex-length,-50-mm-guard,-30mm-climb.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:00:35.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FHN/J2LN/M7AHVUT6/FHNJ2LNM7AHVUT6.png",
+                        "imageNotes": [],
+                        "id": "FHNJ2LNM7AHVUT6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "4 hex length, 50 mm guard, 30mm climb.stl",
+                    "modifiedDate": "2025-02-18 14:00:16.0",
+                    "downloadUrl": "https://content.instructables.com/F9P/EXYS/M7AHVUQI/F9PEXYSM7AHVUQI.stl",
+                    "id": "F9PEXYSM7AHVUQI",
+                    "embedResourceUrl": "https://content.instructables.com/F9P/EXYS/M7AHVUQI/F9PEXYSM7AHVUQI.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBG/DA50/M7AHVURT/forge-derivs/d7cd98161/5-hex-length,-50-mm-guard,-40mm-climb.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "5-hex-length,-50-mm-guard,-40mm-climb.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2025-02-18 14:00:36.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FST/JO3K/M7AHVUT7/FSTJO3KM7AHVUT7.png",
+                        "imageNotes": [],
+                        "id": "FSTJO3KM7AHVUT7",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "5 hex length, 50 mm guard, 40mm climb.stl",
+                    "modifiedDate": "2025-02-18 14:00:18.0",
+                    "downloadUrl": "https://content.instructables.com/FBG/DA50/M7AHVURT/FBGDA50M7AHVURT.stl",
+                    "id": "FBGDA50M7AHVURT",
+                    "embedResourceUrl": "https://content.instructables.com/FBG/DA50/M7AHVURT/FBGDA50M7AHVURT.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Electromagnetic-Marble-Accelerator-for-Gravitrax/step12/Parametric-Rail/",
+            "id": "SH6WC8KM6278QT1",
+            "title": "Parametric Rail",
+            "body": "<p>I designed this rail for 2 reasons:<\/p><ol><li data-list=\"ordered\">Occasionally, the ball would bounce off the normal tracks because it was going so fast.<\/li><li data-list=\"ordered\">I wanted the ball to climb a lot after going through the accelerator, and this required 2 of the normal long rails. The connection between the two makes the ball lose a bit of energy.<\/li><\/ol><p>The rail I designed has a long guard rail at the beginning which prevents the ball from bouncing out at high speeds. With this rail, it never bounces out. It's parametric, so it can be set to any length. I printed it at the maximum size I could, which was 6 hexagons, double the length of the longest rail that comes with Gravitrax. Using the Fusion file below, you can easily change it to fit your needs. Use the favorited parameters, as shown in the screenshot:<\/p><ol><li data-list=\"bullet\">\"NumberOfHexLengths\" determines how long the rail is in the number of hexagons it covers. It should be an integer.<\/li><li data-list=\"bullet\">\"LongGuardLength\" controls the length of the guard rail at the beginning. This should be smaller than the length of the rail.<\/li><li data-list=\"bullet\">\"HeightIncrease\" adjusts the length of the rail to account for the total distance (hypotenuse) being longer than if the track was flat (As shown in the picture). If you plan to use the piece for only small height changes, leave this at zero or something like 10mm. Otherwise, the length adjustment becomes more important and you should measure.<\/li><\/ol><p>More premade STL files of the rail can be found here: <a href=\"https://www.thingiverse.com/thing:6918152\" rel=\"nofollow noopener noreferrer\">https://www.thingiverse.com/thing:6918152<\/a><\/p>",
+            "url": "https://www.instructables.com/Electromagnetic-Marble-Accelerator-for-Gravitrax/step12/Parametric-Rail/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "3d-printing",
+            "title": "3D Printing",
+            "type": "channel"
+        }],
+        "name": "workshop",
+        "title": "Workshop",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EHYLQW4M5V20WUM",
+    "modifiedDate": "2026-09-20 16:24:06.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "PXL_20250114_070532319.jpg",
+            "modifiedDate": "2025-01-13 23:15:55.0",
+            "width": 2309,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FV7/4OWD/M5V249L3/FV74OWDM5V249L3.jpg",
+            "imageNotes": [],
+            "id": "FV74OWDM5V249L3",
+            "height": 1739
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Electromagnetic Marble Accelerator.png",
+            "modifiedDate": "2025-01-13 23:08:43.0",
+            "width": 960,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F8V/VO18/M5V248WX/F8VVO18M5V248WX.png",
+            "imageNotes": [],
+            "id": "F8VVO18M5V248WX",
+            "height": 720
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Electromagnetic Marble Accelerator (1).png",
+            "modifiedDate": "2025-01-13 23:09:55.0",
+            "width": 2500,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FCV/0KZE/M5V2491H/FCV0KZEM5V2491H.png",
+            "imageNotes": [],
+            "id": "FCV0KZEM5V2491H",
+            "height": 2083
+        }
+    ],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2025-01-14 07:56:13.0"
+}
